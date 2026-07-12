@@ -1,0 +1,6 @@
+{
+  "name": "Celo Card Bridge",
+  "description": "A hybrid FinTech/Web3 application for managing virtual debit cards with GBP and USDT, featuring a seamless off-ramp to the Celo network.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
